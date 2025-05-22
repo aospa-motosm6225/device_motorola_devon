@@ -200,6 +200,9 @@ vendor/etc/st21nfc_conf_ss.txt
 vendor/firmware/st21nfc_fw.bin
 vendor/firmware/st21nfc_fw7.bin
 
+# OEM
+vendor/etc/vhw.xml
+
 # SAR firmware
 vendor/firmware/aw9610x_0.bin
 
