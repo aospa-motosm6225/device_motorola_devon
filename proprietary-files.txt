@@ -114,6 +114,7 @@ vendor/lib64/libAncFaceDetect.so|195594573e4faeef6435fce27294f1d9c4de768d
 vendor/lib64/libancbase_fd.so|9ce9d9ddabe9043af58c945719febf98b9de04eb
 vendor/lib64/libBSTSWAD.so
 vendor/lib64/libBSTbase_share.so
+vendor/lib64/libaidenoiser.so|79df345c45b3eba4f0f32a029be6cca9d7cdaab2
 vendor/lib64/libarcsoft_chi_utils.so
 vendor/lib64/libarcsoft_low_light_shot.so
 vendor/lib64/libbitmlengine.so
@@ -147,7 +148,10 @@ vendor/lib64/libmpbase.so
 vendor/lib64/libofflinelog.so
 vendor/lib64/libopencv.so
 vendor/lib64/libopestriping.so
+vendor/lib64/libportrait_repair_ppl3_ocl.so|2ec1cb77fb61894923caf3175c6e08b7dc450866
 vendor/lib64/libremosaic_wrapper.so
+vendor/lib64/libremosaiclib.so|f2864b87e0e1b1a1ddaeace72d7164f69527c328
+vendor/lib64/librmsclib1.so|7ede78d10c559dfbf836dc2e1aa55e1e27633cf7
 vendor/lib64/libswregistrationalgo.so
 vendor/lib64/libtfestriping.so
 vendor/lib64/libundistort_impl.so
@@ -168,6 +172,7 @@ vendor/etc/camera/anc_detect_model|142c95c88ed86f1b403cf60c9d27bc2fc3b1b8dc
 vendor/etc/camera/anc_track_model|b2b7ba6e98afc11dbd815995445dcc33facaceb4
 vendor/etc/camera/dual_golden_wide.bin
 vendor/etc/camera/vidhance_calibration
+vendor/etc/tetras/portrait_repair_composite.model|8833bc6d28160328f76c21deb9720fc4c045a692
 
 # Capsense
 vendor/bin/capsense_reset
