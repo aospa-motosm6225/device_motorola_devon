@@ -24,6 +24,7 @@ namespace_imports = [
     'vendor/qcom/common/system/perf',
     'vendor/qcom/common/vendor/perf',
     'vendor/qcom/common/vendor/media/legacy',
+    'hardware/qcom/display/gralloc',
 ]
 
 lib_fixups: lib_fixups_user_type = {
