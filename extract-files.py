@@ -32,8 +32,9 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
-    'vendor/etc/init/android.hardware.nfc@1.2-service.st-moto.rc': blob_fixup()
+    'vendor/etc/init/android.hardware.nfc@1.2-service.st.vendor.rc': blob_fixup()
         .regex_replace('on property:init.svc.vendor.stflashtool=stopped &&', 'on boot &&')
+        .regex_replace(r'vendor\.st_nfc_hal_service', 'nfc_hal_service')
         .regex_replace('class hal', 'override\n    class hal'),
     ('vendor/lib64/camera/components/com.qti.node.gpu.so', 'vendor/lib64/hw/camera.qcom.so'): blob_fixup()
         .binary_regex_replace(b'camera.mot.is.coming.cts', b'vendor.camera.coming.cts'),
