@@ -9,6 +9,15 @@ on mmi-priority
    setprop vendor.mmi_init.stage priority
 
 on post-fs
+   chown root system /sys/class/fingerprint/fpc1020/irq
+   chmod 0440 /sys/class/fingerprint/fpc1020/irq
+   chown root system /sys/class/fingerprint/fpc1020/irq_cnt
+   chmod 0440 /sys/class/fingerprint/fpc1020/irq_cnt
+   chown root system /sys/class/fingerprint/fpc1020/dev_enable
+   chmod 0220 /sys/class/fingerprint/fpc1020/dev_enable
+   chown system system /dev/esfp0
+   chmod 0660 /dev/esfp0
+
    # "Tap to wake" gesture
    chown root input /sys/class/sensors/dt-gesture/enable
    chmod 0660 /sys/class/sensors/dt-gesture/enable
