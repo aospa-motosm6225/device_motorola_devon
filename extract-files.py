@@ -4,7 +4,6 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-from extract_utils.extract import extract_fns_user_type
 from extract_utils.fixups_blob import (
     blob_fixup,
     blob_fixups_user_type,
@@ -47,16 +46,12 @@ blob_fixups: blob_fixups_user_type = {
         .clear_symbol_version('AHardwareBuffer_unlock'),
 }  # fmt: skip
 
-extract_fns: extract_fns_user_type = {
-}
-
 module = ExtractUtilsModule(
     'devon',
     'motorola',
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
     namespace_imports=namespace_imports,
-    extract_fns=extract_fns,
     add_generated_carriersettings=True,
 )
 
